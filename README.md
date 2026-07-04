@@ -31,7 +31,7 @@
 
 - 🎓 Engineering student in **Electrical & Computer Science**
 - 🤖 Learning **AI/ML using Python**
-- 💻 Practicing **Data Structures & Algorithms (C++)**
+- 💻 Practicing **Data Structures & Algorithms (C,C++)**
 - 🌐 Exploring **Gen AI & Agentic AI**
 - 🚀 Goal: Become a **Software Developer / AI Engineer**
 

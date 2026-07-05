@@ -39,7 +39,7 @@
 
 <div align="center">
 
-## 🎮 CURRENT MISSION
+## 🎮 CURRENT MISSIONS
 
 </div>
 

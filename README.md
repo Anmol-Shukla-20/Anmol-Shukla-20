@@ -239,9 +239,6 @@ project = {
     "status": "DEPLOYED🚀"
 }
 ```
-🌍 **Live Demo:**
-https://gdg-x-gfg-project.uc.r.appspot.com
-
 **Tech:** APIs • MongoDB • JavaScript • Google Cloud
 </td>
 

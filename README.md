@@ -189,7 +189,6 @@ project = {
     "status": "DEPLOYED"
 }
 ```
-
 **Tech:** APIs • Python • JavaScript • Google Cloud
 
 </td>

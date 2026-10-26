@@ -17,7 +17,7 @@
 ╔═══════════════════════════════════════════════════════════════╗
 ║  🎓 HERO CLASS: Electrical & Computer Science Student         ║
 ║  🎯 MAIN QUEST: Becoming AI/ML Engineer & Software Developer  ║
-║  ⚔️  SPECIAL ABILITY: Fast Learner & Problem Solver           ║
+║  ⚔️ SPECIAL ABILITY: Fast Learner & Problem Solver            ║
 ║  🌟 ALIGNMENT: Curious Builder (Always Improving)             ║
 ╚═══════════════════════════════════════════════════════════════╝
 

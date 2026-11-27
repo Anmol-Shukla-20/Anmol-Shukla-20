@@ -2,7 +2,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/anmol-shukla-0294972b9)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shuklaanmol811@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20My%20Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white)](https://anmol-shukla-portfolio.netlify.app/)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-FF5722?style=for-the-badge&logo=todoist&logoColor=white)](https://anmol-shukla-portfolio.netlify.app/)
 
 </div>
 
